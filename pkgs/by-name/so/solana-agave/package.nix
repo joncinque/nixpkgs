@@ -132,6 +132,7 @@ stdenv.mkDerivation (
         "librocksdb-sys-0.17.3+10.4.2" = "sha256-9Wt0b6UFXDzdZWPsbwQEcPGXuCZWJ10bEJD/MGxNq/0=";
       } // lib.optionalAttrs finalAttrs.passthru.solana.jitoSupport {
         "jito-priority-fee-distribution-sdk-0.0.1" = "sha256-HlA78CB7CXVbIAa6sRdwJvBGIdyew3sLITqorpSv3cY=";
+        "tonic-0.14.9" = "sha256-KdCZBnMnPoYrLfTLIAi0okGEr6HILYKBtYuKSpw9/cI=";
       };
     };
 
@@ -140,6 +141,8 @@ stdenv.mkDerivation (
 
       outputHashes = {
         "librocksdb-sys-0.17.3+10.4.2" = "sha256-9Wt0b6UFXDzdZWPsbwQEcPGXuCZWJ10bEJD/MGxNq/0=";
+      } // lib.optionalAttrs finalAttrs.passthru.solana.jitoSupport {
+        "tonic-0.14.9" = "sha256-KdCZBnMnPoYrLfTLIAi0okGEr6HILYKBtYuKSpw9/cI=";
       };
     };
 
